@@ -11,4 +11,4 @@ You can follow [this guide](https://software.intel.com/en-us/get-started-edison-
 [This guide](https://learn.sparkfun.com/tutorials/edison-getting-started-guide#ssh-ing-into-the-edison) is also helpful if you would like to transfer files with the Edison. To stay consistent with the rest of the walkthrough, put the Beacon folder in the root directory.
 
 ##Getting the beacon service going
-Thankfully this is the relatively easy part. Assuming you've got your command line up (and that this is the first thing you're doing) enter: `cd Beacon` The absolute path is `cd /home/root/Beacon`. From here enter `node BeaconMachineManager.js`  You should now be up and running!
+Thankfully this is the relatively easy part. Assuming you've got your command line up (and that this is the first thing you're doing) enter: `cd Beacon` If that doesn't work use the absolute path: `cd /home/root/Beacon`. From here enter `node BeaconMachineManager.js`  You should now be up and running!
