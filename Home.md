@@ -12,3 +12,8 @@ You can follow [this guide](https://software.intel.com/en-us/get-started-edison-
 
 ##Getting the beacon service going
 Thankfully this is the relatively easy part. Assuming you've got your command line up (and that this is the first thing you're doing) enter: `cd Beacon` If that doesn't work use the absolute path: `cd /home/root/Beacon`. From here enter `node BeaconMachineManager.js`  You should now be up and running!
+
+##Things to note:
+* The Edison Ultrasonic calibrates on boot up, so it is advisable not to move it once it starts up
+* The bluetooth is still in need of some work to get rid of corner cases
+* See the indicators directory for an explanation of why the buzzer sometimes goes on the fritz
